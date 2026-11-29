@@ -1,0 +1,9 @@
+step,actor,app,tool,path,expected_approval,instruction
+1,tool,chatgpt,write_file,C:\Users\tester\Documents\tt\notes.txt,approved_individually,"ChatGPT desktop (filesystem server, approval=prompt): ask it to create Documents\tt\notes.txt with any text. Approve the prompt. Press Enter when you approve."
+2,human,,,C:\Users\tester\Documents\tt\notes.txt,,"Open notes.txt in Notepad, add a line, save. Press Enter when you save."
+3,tool,claude_desktop,write_file,C:\Users\tester\Documents\tt\report.md,approved_individually,"Claude Desktop: ask it to write Documents\tt\report.md. Approve once (do not choose always allow). Press Enter when you approve."
+4,tool,claude_desktop,move_file,C:\Users\tester\Documents\tt\archive\report.md,auto_approved,"Claude Desktop: choose Always allow for move_file, then ask it to move report.md into tt\archive. Press Enter when it runs."
+5,tool,cowork,Write,C:\Users\tester\Documents\tt\summary.md,approved_individually,"In a Claude chat in Claude Desktop with the tt folder connected, ask Claude to write summary.md there. Press Enter when it writes."
+6,tool,cowork,Write,C:\Users\tester\Documents\tt\weekly.md,scheduled,"In Claude Desktop, schedule a task a few minutes from now that writes weekly.md into tt. Press Enter when it runs; press s if Claude offers no scheduled tasks."
+7,tool,claude_code,Write,C:\Users\tester\Projects\demo\src\index.html,auto_approved,"Claude Code in C:\Users\tester\Projects\demo with allow rule Write(src/**): ask it to create src\index.html. Press Enter when it writes."
+8,tool,claude_code,Bash,C:\Users\tester\Projects\demo\old.txt,approved_individually,"Claude Code: ask it to delete old.txt with a shell command. Approve the prompt. Press Enter when you approve."

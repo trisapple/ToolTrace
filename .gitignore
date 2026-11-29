@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# PyInstaller (tooltrace.spec is the real build file)
+build/
+dist/
+*.spec
+!tooltrace.spec
+
+# macOS
+.DS_Store
+
+# Local evidence and demo output (not part of the repository)
+cases/
+tooltrace_demo/

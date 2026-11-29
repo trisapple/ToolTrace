@@ -1,0 +1,62 @@
+60 cases (30 tampered), 2377 tool calls, 9883 host operations (1988 by tools, 2483 by the user)
+
+Application record files found: 840/840
+
+Linking tool calls to host events (micro-averaged over all cases)
+  condition        method                                links   prec recall     F1
+  fsutil           ToolTrace                              2099  0.907  1.000  0.951
+  fsutil           ToolTrace high only                    1956  0.973  1.000  0.986
+  fsutil           Baseline: time window                  6891  0.276  1.000  0.433
+  fsutil           Baseline: time window + file name      1965  0.968  1.000  0.984
+
+  mftecmd          ToolTrace                              2215  0.859  1.000  0.924
+  mftecmd          ToolTrace high only                    1913  0.995  1.000  0.997
+  mftecmd          Baseline: time window                  6856  0.278  1.000  0.435
+  mftecmd          Baseline: time window + file name      1966  0.968  1.000  0.984
+  mftecmd          without agent_data                     2215  0.859  1.000  0.924
+  mftecmd          without content                        2215  0.859  1.000  0.924
+  mftecmd          without exclusive                      3091  0.616  1.000  0.762
+  mftecmd          without path                              0  0.000  0.000  0.000
+  mftecmd          without process                        2215  0.859  1.000  0.924
+  mftecmd          without read_only                      2239  0.850  1.000  0.919
+  mftecmd          without time                           3183  0.598  1.000  0.748
+
+  mftecmd+sysmon   ToolTrace                              3383  0.939  1.000  0.969
+  mftecmd+sysmon   ToolTrace high only                    3164  0.998  0.999  0.998
+  mftecmd+sysmon   Baseline: time window                  8986  0.354  1.000  0.522
+  mftecmd+sysmon   Baseline: time window + file name      3296  0.964  1.000  0.982
+  mftecmd+sysmon   without agent_data                     3597  0.883  1.000  0.938
+  mftecmd+sysmon   without content                        3383  0.939  1.000  0.969
+  mftecmd+sysmon   without exclusive                      4386  0.724  1.000  0.840
+  mftecmd+sysmon   without path                           2193  0.581  0.669  0.622
+  mftecmd+sysmon   without process                        3763  0.844  1.000  0.916
+  mftecmd+sysmon   without read_only                      3409  0.932  1.000  0.965
+  mftecmd+sysmon   without time                           4253  0.747  1.000  0.855
+
+Approval context (mftecmd condition)
+  all                                          2200/2200
+  allowed in advance (mode)                     149/149 
+  allowed in advance (rule)                     470/470 
+  allowed in advance (setting)                  188/188 
+  application default (assumed)                 434/434 
+  approved per call                             370/370 
+  mode chosen by the app                         98/98  
+  policy changed, earlier copy available         64/64  
+  policy changed, no earlier copy                42/42  
+  policy rewritten after the calls (tamper)      69/69  
+  read-only tool                                135/135 
+  scheduled task                                181/181 
+
+Tampering detected (detected/injected, orphan alerts with Sysmon)
+  delete_transcript  fsutil: 8/8   mftecmd: 8/8   mftecmd+sysmon: 8/8 (orphan 8)
+  remove_entry       fsutil: 12/12   mftecmd: 12/12   mftecmd+sysmon: 12/12 (orphan 9)
+  remove_log_lines   fsutil: 13/13   mftecmd: 13/13   mftecmd+sysmon: 13/13 (orphan 6)
+  alter_timestamp    fsutil: 8/8   mftecmd: 8/8   mftecmd+sysmon: 8/8 (orphan 2)
+  edit_config        fsutil: 8/8   mftecmd: 8/8   mftecmd+sysmon: 8/8 (orphan 0)
+
+False tampering alarms in clean cases
+  fsutil           0 finding(s) in 0/30 clean cases, 0 unconfirmed-effect warning(s)
+  mftecmd          0 finding(s) in 0/30 clean cases, 0 unconfirmed-effect warning(s)
+  mftecmd+sysmon   0 finding(s) in 0/30 clean cases, 0 unconfirmed-effect warning(s)
+
+Seconds per case: fsutil 0.02, mftecmd 0.024, mftecmd+sysmon 0.033

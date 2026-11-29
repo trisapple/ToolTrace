@@ -1,0 +1,38 @@
+name: release
+# ToolTrace has no version number. Every push to main (or a manual run) builds the Windows
+# executable and replaces it on one release, tagged "latest", so the download link never changes.
+# GitHub shows the SHA-256 digest of each release file.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: release
+  cancel-in-progress: true
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install ".[dev]" pyinstaller
+      - run: pytest -q
+      # One executable: opens the window when double-clicked, works as a command-line tool otherwise.
+      # tooltrace.spec leaves out unused parts of Python and Tcl/Tk to keep the download small.
+      - run: pyinstaller tooltrace.spec
+      - run: dist\tooltrace.exe demo -o demo_out
+      - run: dist\tooltrace.exe bench --cases 6 --no-ablation --quiet
+      # Place-name time zones need the bundled tzdata; --tz is checked before anything else runs.
+      - run: dist\tooltrace.exe analyze demo_out\evidence --tz Europe/London -o tz_check
+      - name: Replace the release
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release delete latest --cleanup-tag --yes || true
+          gh release create latest dist/tooltrace.exe --title ToolTrace --target "$GITHUB_SHA" \
+            --notes "Built from $GITHUB_SHA on main."

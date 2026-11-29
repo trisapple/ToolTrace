@@ -1,0 +1,34 @@
+[
+  {
+    "journal_records": 10370,
+    "host_events": 10154,
+    "tool_calls": 40,
+    "links": 35,
+    "seconds": 0.19,
+    "records_per_second": 54213
+  },
+  {
+    "journal_records": 100370,
+    "host_events": 100154,
+    "tool_calls": 40,
+    "links": 35,
+    "seconds": 2.06,
+    "records_per_second": 48750
+  },
+  {
+    "journal_records": 500370,
+    "host_events": 500154,
+    "tool_calls": 40,
+    "links": 35,
+    "seconds": 11.72,
+    "records_per_second": 42705
+  },
+  {
+    "journal_records": 1000370,
+    "host_events": 1000154,
+    "tool_calls": 40,
+    "links": 35,
+    "seconds": 27.21,
+    "records_per_second": 36759
+  }
+]

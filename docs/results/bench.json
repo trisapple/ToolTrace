@@ -1,0 +1,610 @@
+{
+  "cases": {
+    "cases": 60,
+    "tampered cases": 30,
+    "host operations": 9883,
+    "tool-caused operations": 1988,
+    "human operations": 2483,
+    "tool calls recovered": 2377,
+    "artifact files written": 840,
+    "artifact files found": 840
+  },
+  "artifacts_missed": {},
+  "linking": {
+    "fsutil": {
+      "ToolTrace": {
+        "links": 2099,
+        "correct": 1903,
+        "effects": 1903,
+        "found": 1903,
+        "precision": 0.907,
+        "recall": 1.0,
+        "f1": 0.951
+      },
+      "ToolTrace high": {
+        "links": 1956,
+        "correct": 1903,
+        "effects": 1903,
+        "found": 1903,
+        "precision": 0.973,
+        "recall": 1.0,
+        "f1": 0.986
+      },
+      "ToolTrace medium": {
+        "links": 79,
+        "correct": 0,
+        "effects": 1903,
+        "found": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "ToolTrace low": {
+        "links": 64,
+        "correct": 0,
+        "effects": 1903,
+        "found": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "ToolTrace high only": {
+        "links": 1956,
+        "correct": 1903,
+        "effects": 1903,
+        "found": 1903,
+        "precision": 0.973,
+        "recall": 1.0,
+        "f1": 0.986
+      },
+      "Baseline: time window": {
+        "links": 6891,
+        "correct": 1903,
+        "effects": 1903,
+        "found": 1903,
+        "precision": 0.276,
+        "recall": 1.0,
+        "f1": 0.433
+      },
+      "Baseline: time window + file name": {
+        "links": 1965,
+        "correct": 1903,
+        "effects": 1903,
+        "found": 1903,
+        "precision": 0.968,
+        "recall": 1.0,
+        "f1": 0.984
+      }
+    },
+    "mftecmd": {
+      "ToolTrace": {
+        "links": 2215,
+        "correct": 1903,
+        "effects": 1903,
+        "found": 1903,
+        "precision": 0.859,
+        "recall": 1.0,
+        "f1": 0.924
+      },
+      "ToolTrace high": {
+        "links": 1913,
+        "correct": 1903,
+        "effects": 1903,
+        "found": 1903,
+        "precision": 0.995,
+        "recall": 1.0,
+        "f1": 0.997
+      },
+      "ToolTrace medium": {
+        "links": 146,
+        "correct": 0,
+        "effects": 1903,
+        "found": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "ToolTrace low": {
+        "links": 156,
+        "correct": 0,
+        "effects": 1903,
+        "found": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "ToolTrace high only": {
+        "links": 1913,
+        "correct": 1903,
+        "effects": 1903,
+        "found": 1903,
+        "precision": 0.995,
+        "recall": 1.0,
+        "f1": 0.997
+      },
+      "Baseline: time window": {
+        "links": 6856,
+        "correct": 1903,
+        "effects": 1903,
+        "found": 1903,
+        "precision": 0.278,
+        "recall": 1.0,
+        "f1": 0.435
+      },
+      "Baseline: time window + file name": {
+        "links": 1966,
+        "correct": 1903,
+        "effects": 1903,
+        "found": 1903,
+        "precision": 0.968,
+        "recall": 1.0,
+        "f1": 0.984
+      },
+      "without time": {
+        "links": 3183,
+        "correct": 1903,
+        "effects": 1903,
+        "found": 1903,
+        "precision": 0.598,
+        "recall": 1.0,
+        "f1": 0.748
+      },
+      "without path": {
+        "links": 0,
+        "correct": 0,
+        "effects": 1903,
+        "found": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "without process": {
+        "links": 2215,
+        "correct": 1903,
+        "effects": 1903,
+        "found": 1903,
+        "precision": 0.859,
+        "recall": 1.0,
+        "f1": 0.924
+      },
+      "without content": {
+        "links": 2215,
+        "correct": 1903,
+        "effects": 1903,
+        "found": 1903,
+        "precision": 0.859,
+        "recall": 1.0,
+        "f1": 0.924
+      },
+      "without exclusive": {
+        "links": 3091,
+        "correct": 1903,
+        "effects": 1903,
+        "found": 1903,
+        "precision": 0.616,
+        "recall": 1.0,
+        "f1": 0.762
+      },
+      "without agent_data": {
+        "links": 2215,
+        "correct": 1903,
+        "effects": 1903,
+        "found": 1903,
+        "precision": 0.859,
+        "recall": 1.0,
+        "f1": 0.924
+      },
+      "without read_only": {
+        "links": 2239,
+        "correct": 1903,
+        "effects": 1903,
+        "found": 1903,
+        "precision": 0.85,
+        "recall": 1.0,
+        "f1": 0.919
+      }
+    },
+    "mftecmd+sysmon": {
+      "ToolTrace": {
+        "links": 3383,
+        "correct": 3177,
+        "effects": 1903,
+        "found": 1903,
+        "precision": 0.939,
+        "recall": 1.0,
+        "f1": 0.969
+      },
+      "ToolTrace high": {
+        "links": 3164,
+        "correct": 3157,
+        "effects": 1903,
+        "found": 1901,
+        "precision": 0.998,
+        "recall": 0.999,
+        "f1": 0.998
+      },
+      "ToolTrace medium": {
+        "links": 39,
+        "correct": 20,
+        "effects": 1903,
+        "found": 18,
+        "precision": 0.513,
+        "recall": 0.009,
+        "f1": 0.019
+      },
+      "ToolTrace low": {
+        "links": 180,
+        "correct": 0,
+        "effects": 1903,
+        "found": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "ToolTrace high only": {
+        "links": 3164,
+        "correct": 3157,
+        "effects": 1903,
+        "found": 1901,
+        "precision": 0.998,
+        "recall": 0.999,
+        "f1": 0.998
+      },
+      "Baseline: time window": {
+        "links": 8986,
+        "correct": 3177,
+        "effects": 1903,
+        "found": 1903,
+        "precision": 0.354,
+        "recall": 1.0,
+        "f1": 0.522
+      },
+      "Baseline: time window + file name": {
+        "links": 3296,
+        "correct": 3177,
+        "effects": 1903,
+        "found": 1903,
+        "precision": 0.964,
+        "recall": 1.0,
+        "f1": 0.982
+      },
+      "without time": {
+        "links": 4253,
+        "correct": 3177,
+        "effects": 1903,
+        "found": 1903,
+        "precision": 0.747,
+        "recall": 1.0,
+        "f1": 0.855
+      },
+      "without path": {
+        "links": 2193,
+        "correct": 1274,
+        "effects": 1903,
+        "found": 1274,
+        "precision": 0.581,
+        "recall": 0.669,
+        "f1": 0.622
+      },
+      "without process": {
+        "links": 3763,
+        "correct": 3177,
+        "effects": 1903,
+        "found": 1903,
+        "precision": 0.844,
+        "recall": 1.0,
+        "f1": 0.916
+      },
+      "without content": {
+        "links": 3383,
+        "correct": 3177,
+        "effects": 1903,
+        "found": 1903,
+        "precision": 0.939,
+        "recall": 1.0,
+        "f1": 0.969
+      },
+      "without exclusive": {
+        "links": 4386,
+        "correct": 3177,
+        "effects": 1903,
+        "found": 1903,
+        "precision": 0.724,
+        "recall": 1.0,
+        "f1": 0.84
+      },
+      "without agent_data": {
+        "links": 3597,
+        "correct": 3177,
+        "effects": 1903,
+        "found": 1903,
+        "precision": 0.883,
+        "recall": 1.0,
+        "f1": 0.938
+      },
+      "without read_only": {
+        "links": 3409,
+        "correct": 3177,
+        "effects": 1903,
+        "found": 1903,
+        "precision": 0.932,
+        "recall": 1.0,
+        "f1": 0.965
+      }
+    }
+  },
+  "approval": {
+    "fsutil": {
+      "approved per call": {
+        "correct": 370,
+        "total": 370
+      },
+      "allowed in advance (setting)": {
+        "correct": 188,
+        "total": 188
+      },
+      "scheduled task": {
+        "correct": 181,
+        "total": 181
+      },
+      "allowed in advance (rule)": {
+        "correct": 470,
+        "total": 470
+      },
+      "mode chosen by the app": {
+        "correct": 98,
+        "total": 98
+      },
+      "application default (assumed)": {
+        "correct": 434,
+        "total": 434
+      },
+      "allowed in advance (mode)": {
+        "correct": 149,
+        "total": 149
+      },
+      "read-only tool": {
+        "correct": 135,
+        "total": 135
+      },
+      "policy changed, no earlier copy": {
+        "correct": 42,
+        "total": 42
+      },
+      "policy changed, earlier copy available": {
+        "correct": 64,
+        "total": 64
+      },
+      "policy rewritten after the calls (tamper)": {
+        "correct": 69,
+        "total": 69
+      },
+      "all": {
+        "correct": 2200,
+        "total": 2200
+      }
+    },
+    "mftecmd": {
+      "approved per call": {
+        "correct": 370,
+        "total": 370
+      },
+      "allowed in advance (setting)": {
+        "correct": 188,
+        "total": 188
+      },
+      "scheduled task": {
+        "correct": 181,
+        "total": 181
+      },
+      "allowed in advance (rule)": {
+        "correct": 470,
+        "total": 470
+      },
+      "mode chosen by the app": {
+        "correct": 98,
+        "total": 98
+      },
+      "application default (assumed)": {
+        "correct": 434,
+        "total": 434
+      },
+      "allowed in advance (mode)": {
+        "correct": 149,
+        "total": 149
+      },
+      "read-only tool": {
+        "correct": 135,
+        "total": 135
+      },
+      "policy changed, no earlier copy": {
+        "correct": 42,
+        "total": 42
+      },
+      "policy changed, earlier copy available": {
+        "correct": 64,
+        "total": 64
+      },
+      "policy rewritten after the calls (tamper)": {
+        "correct": 69,
+        "total": 69
+      },
+      "all": {
+        "correct": 2200,
+        "total": 2200
+      }
+    },
+    "mftecmd+sysmon": {
+      "approved per call": {
+        "correct": 370,
+        "total": 370
+      },
+      "allowed in advance (setting)": {
+        "correct": 188,
+        "total": 188
+      },
+      "scheduled task": {
+        "correct": 181,
+        "total": 181
+      },
+      "allowed in advance (rule)": {
+        "correct": 470,
+        "total": 470
+      },
+      "mode chosen by the app": {
+        "correct": 98,
+        "total": 98
+      },
+      "application default (assumed)": {
+        "correct": 434,
+        "total": 434
+      },
+      "allowed in advance (mode)": {
+        "correct": 149,
+        "total": 149
+      },
+      "read-only tool": {
+        "correct": 135,
+        "total": 135
+      },
+      "policy changed, no earlier copy": {
+        "correct": 42,
+        "total": 42
+      },
+      "policy changed, earlier copy available": {
+        "correct": 64,
+        "total": 64
+      },
+      "policy rewritten after the calls (tamper)": {
+        "correct": 69,
+        "total": 69
+      },
+      "all": {
+        "correct": 2200,
+        "total": 2200
+      }
+    }
+  },
+  "tampering": {
+    "fsutil": {
+      "remove_entry": {
+        "injected": 12,
+        "detected": 12,
+        "orphan_alert": 0
+      },
+      "alter_timestamp": {
+        "injected": 8,
+        "detected": 8,
+        "orphan_alert": 0
+      },
+      "remove_log_lines": {
+        "injected": 13,
+        "detected": 13,
+        "orphan_alert": 0
+      },
+      "delete_transcript": {
+        "injected": 8,
+        "detected": 8,
+        "orphan_alert": 0
+      },
+      "edit_config": {
+        "injected": 8,
+        "detected": 8,
+        "orphan_alert": 0
+      }
+    },
+    "mftecmd": {
+      "remove_entry": {
+        "injected": 12,
+        "detected": 12,
+        "orphan_alert": 0
+      },
+      "alter_timestamp": {
+        "injected": 8,
+        "detected": 8,
+        "orphan_alert": 0
+      },
+      "remove_log_lines": {
+        "injected": 13,
+        "detected": 13,
+        "orphan_alert": 0
+      },
+      "delete_transcript": {
+        "injected": 8,
+        "detected": 8,
+        "orphan_alert": 0
+      },
+      "edit_config": {
+        "injected": 8,
+        "detected": 8,
+        "orphan_alert": 0
+      }
+    },
+    "mftecmd+sysmon": {
+      "remove_entry": {
+        "injected": 12,
+        "detected": 12,
+        "orphan_alert": 9
+      },
+      "alter_timestamp": {
+        "injected": 8,
+        "detected": 8,
+        "orphan_alert": 2
+      },
+      "remove_log_lines": {
+        "injected": 13,
+        "detected": 13,
+        "orphan_alert": 6
+      },
+      "delete_transcript": {
+        "injected": 8,
+        "detected": 8,
+        "orphan_alert": 8
+      },
+      "edit_config": {
+        "injected": 8,
+        "detected": 8,
+        "orphan_alert": 0
+      }
+    }
+  },
+  "false_alarms": {
+    "fsutil": {
+      "clean_cases": 30,
+      "tamper_findings": 0,
+      "clean_cases_with_any": 0,
+      "unconfirmed_effect_warnings": 0
+    },
+    "mftecmd": {
+      "clean_cases": 30,
+      "tamper_findings": 0,
+      "clean_cases_with_any": 0,
+      "unconfirmed_effect_warnings": 0
+    },
+    "mftecmd+sysmon": {
+      "clean_cases": 30,
+      "tamper_findings": 0,
+      "clean_cases_with_any": 0,
+      "unconfirmed_effect_warnings": 0
+    }
+  },
+  "seconds_per_case": {
+    "fsutil": 0.02,
+    "mftecmd": 0.024,
+    "mftecmd+sysmon": 0.033
+  },
+  "per_case_f1": {
+    "fsutil": {
+      "mean": 0.952,
+      "stdev": 0.026
+    },
+    "mftecmd": {
+      "mean": 0.925,
+      "stdev": 0.027
+    },
+    "mftecmd+sysmon": {
+      "mean": 0.969,
+      "stdev": 0.016
+    }
+  }
+}

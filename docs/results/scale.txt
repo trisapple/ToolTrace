@@ -1,0 +1,5 @@
+ journal records  host events tool calls  links  seconds  records/s
+           10370        10154         40     35     0.19      54213
+          100370       100154         40     35     2.06      48750
+          500370       500154         40     35    11.72      42705
+         1000370      1000154         40     35    27.21      36759
